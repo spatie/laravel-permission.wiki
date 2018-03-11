@@ -1,1 +1,1 @@
-If you're using PhpStorm with your Laravel project and using laravel-permission, you may want to add some custom Blade directives to PhpStorm for better syntax highlighting and checking. See https://github.com/spatie/laravel-permission/wiki/Extending-PhpStorm-to-support-Blade-Directives-for-the-laravel-permission-package
+For non-package-specific documentation, see the index of Wiki articles in the nav column to the right.
