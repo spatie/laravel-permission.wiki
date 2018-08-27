@@ -1,1 +1,0 @@
-For non-package-specific documentation, see the index of Wiki articles in the nav column to the right.
