@@ -1,4 +1,4 @@
-If you want an "Admin" role to response `true` to all permissions, without needing to assign all those permissions to a role, you can use Laravel's `Gate::before()` method. For example:
+If you want an "Admin" role to respond `true` to all permissions, without needing to assign all those permissions to a role, you can use Laravel's `Gate::before()` method. For example:
 
 ```php
 use Illuminate\Support\Facades\Gate;
