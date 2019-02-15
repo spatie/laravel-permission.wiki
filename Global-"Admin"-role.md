@@ -12,7 +12,7 @@ class AuthServiceProvider extends ServiceProvider
         // Implicitly grant "Admin" role all permissions
         // This works in the app by using gate-related functions like auth()->user->can() and @can()
         Gate::before(function ($user, $ability) {
-            return $user->hasRole('Admin');
+            return $user->hasRole('Admin') ? true : null;
         });
     }
 }
