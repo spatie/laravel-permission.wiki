@@ -17,5 +17,3 @@ class AuthServiceProvider extends ServiceProvider
     }
 }
 ```
-
-Gate needs to return 'null' rather than 'false'. [https://laracasts.com/discuss/channels/laravel/policy-gets-never-called#reply=492526](See why.)
