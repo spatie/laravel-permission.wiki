@@ -1,14 +1,15 @@
 
 
 1. In PhpStorm, open Preferences, and navigate to **Languages and Frameworks -> PHP -> Blade**
-2. Click on the `Directives` tab.
+(File | Settings | Languages & Frameworks | PHP | Blade)
+2. Uncheck "Use default settings", then click on the `Directives` tab.
 3. Add the following new directives for the laravel-permission package:
 
 
 **role**
 - has parameter = YES
 - Prefix: `<?php if(auth()->check() && auth()->user()->hasRole(`
-- Suffix: `)): ?>`
+- Suffix: `)); ?>`
 
 --
 
@@ -22,7 +23,7 @@
 **hasrole**
 - has parameter = YES
 - Prefix: `<?php if(auth()->check() && auth()->user()->hasRole(`
-- Suffix: `)): ?>`
+- Suffix: `)); ?>`
 
 --
 
@@ -36,7 +37,7 @@
 **hasanyrole**
 - has parameter = YES
 - Prefix: `<?php if(auth()->check() && auth()->user()->hasAnyRole(`
-- Suffix: `)): ?>`
+- Suffix: `)); ?>`
 
 --
 
@@ -50,7 +51,7 @@
 **hasallroles**
 - has parameter = YES
 - Prefix: `<?php if(auth()->check() && auth()->user()->hasAllRoles(`
-- Suffix: `)): ?>`
+- Suffix: `)); ?>`
 
 --
 
