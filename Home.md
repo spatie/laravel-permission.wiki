@@ -1,1 +1,2 @@
-For non-package-specific documentation, see the index of Wiki articles in the nav column to the right.
+Please see the package documentation at:
+https://docs.spatie.be/laravel-permission/
