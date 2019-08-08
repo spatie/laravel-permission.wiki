@@ -1,0 +1,1 @@
+This article has moved to https://docs.spatie.be/laravel-permission/v2/advanced-usage/phpstorm/
